@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}" dir="{{DIR}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#0E2A5A">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="{{CANON}}">
+<link rel="alternate" hreflang="ar" href="{{URL_AR}}">
+<link rel="alternate" hreflang="en" href="{{URL_EN}}">
+<link rel="alternate" hreflang="x-default" href="{{URL_AR}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{SITE_NAME}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{CANON}}">
+<meta property="og:image" content="{{DOMAIN}}/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="{{OG_LOCALE}}">
+<meta property="og:locale:alternate" content="{{OG_LOCALE_ALT}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{TITLE}}">
+<meta name="twitter:description" content="{{DESC}}">
+<meta name="twitter:image" content="{{DOMAIN}}/img/og-image.jpg">
+<link rel="icon" href="{{ROOT}}favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ROOT}}img/favicon-32.png">
+<link rel="apple-touch-icon" href="{{ROOT}}img/apple-touch-icon.png">
+<link rel="manifest" href="{{ROOT}}site.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="{{ROOT}}fonts/ibm-plex-sans-arabic-{{FSUB}}-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="{{ROOT}}fonts/cairo-{{FSUB}}-800-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="{{ROOT}}img/precious-door-480.webp" imagesrcset="{{ROOT}}img/precious-door-480.webp 480w, {{ROOT}}img/precious-door.webp 900w" imagesizes="(max-width:640px) 260px, 430px" fetchpriority="high">
+<!--INLINECSS-->
+<!--JSONLD-->
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 17V6a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v11h2"/><path d="M14 17h-4"/><path d="M14 9h4l3 4v4h-2"/><circle cx="7" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></symbol>
+<symbol id="i-package" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5"/><path d="M12 13v8"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></symbol>
+<symbol id="i-building" viewBox="0 0 24 24"><path d="M6 21V4h9v17"/><path d="M15 9h4v12"/><path d="M3 21h18"/><path d="M9 8h3M9 12h3M9 16h3"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4z"/></symbol>
+<symbol id="i-clipcheck" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h13l-2.5 4 2.5 4H5"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></symbol>
+<symbol id="i-calcheck" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="m9 15.5 2 2 4-4"/></symbol>
+<symbol id="i-filecheck" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="m9 15 2 2 4-4"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8.2-8 9-4.8-.8-8-4.5-8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-factory" viewBox="0 0 24 24"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2z"/><path d="M7 18h1M12 18h1M17 18h1"/></symbol>
+<symbol id="i-hardhat" viewBox="0 0 24 24"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M14 6a6 6 0 0 1 6 6v3"/><path d="M4 15v-3a6 6 0 0 1 6-6"/><rect x="2" y="15" width="20" height="4" rx="1"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+<symbol id="i-idcard" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.6 1.7-2.4 3-2.4s2.4.8 3 2.4M15 10h3M15 14h3"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
+<symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></symbol>
+<symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5 7 22l5-3 5 3-1.5-7.5"/></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12"/><path d="M5 7h14"/><path d="m5 7-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.8"/><path d="M17 14.2a5.5 5.5 0 0 1 4.5 5.8"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></symbol>
+<symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.3 18a10 10 0 1 1 17.4 0"/></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H15a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h6.5"/></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 4 13c0-6 6-9 16-9 0 10-3 16-9 16z"/><path d="M4 21c2-6 5-9 9-11"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol>
+<symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20"/><path d="m9 3 3 6 3-6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main" data-en="Skip to content">تخطي إلى المحتوى</a>
+
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <i aria-hidden="true"></i>
+      <span class="bn"><b data-en="Precious Door">بريشيوس دور</b><small data-en="Transport &amp; Contracting">النقل والمقاولات</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية" data-en-aria="Main navigation">
+      <a href="#about" data-en="About">من نحن</a>
+      <a href="#services" data-en="Services">خدماتنا</a>
+      <a href="#process" data-en="How it works">آلية العمل</a>
+      <a href="#vision" data-en="Vision">رؤيتنا</a>
+      <a href="#clients" data-en="Clients">عملاؤنا</a>
+      <a href="#faq" data-en="FAQ">الأسئلة الشائعة</a>
+      <a href="#contact" data-en="Contact">تواصل معنا</a>
+      <a class="btn btn-amber nav-cta" href="#contact" data-en="Request a quote">اطلب عرض سعر</a>
+    </nav>
+    <a class="btn btn-amber btn-sm head-cta" href="#contact" data-en="Request a quote">اطلب عرض سعر</a>
+    <a class="lang" href="{{ALT_HREF}}" hreflang="{{ALT_LANG}}" lang="{{ALT_LANG}}" rel="alternate">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg>
+      <span>{{ALT_LABEL}}</span>
+    </a>
+    <button class="burger" id="burger" type="button" aria-label="القائمة" data-en-aria="Menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero on-dark" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="lbl" data-en="Transport &amp; contracting · Madinah, KSA">النقل والمقاولات · المدينة المنورة</p>
+      <h1 id="h1"><span data-en="Your trusted partner in">شريككم الموثوق في</span> <em data-en="building-materials supply chains">سلاسل إمداد مواد البناء</em></h1>
+      <p class="lead" data-en="We transport and supply raw and building materials with a qualified fleet and a professional team, supporting ready-mix concrete plants, contractors and construction-sector entities.">ننقل ونورّد المواد الخام ومواد البناء بأسطول مؤهل وفريق محترف، لدعم مصانع الخرسانة الجاهزة وشركات المقاولات وجهات قطاع الإنشاءات.</p>
+      <div class="cta">
+        <a class="btn btn-amber" href="#contact" data-en="Request a quote">اطلب عرض سعر</a>
+        <a class="btn btn-ghost" href="{{WA_URL}}" target="_blank" rel="noopener" data-en="WhatsApp us">تواصل عبر واتساب</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="{{ROOT}}img/precious-door-480.webp" srcset="{{ROOT}}img/precious-door-480.webp 480w, {{ROOT}}img/precious-door.webp 900w" sizes="(max-width:640px) 260px, 430px" width="900" height="900" fetchpriority="high" decoding="async" alt="شعار شركة بريشيوس دور: شاحنة أمام رافعة بناء" data-en-alt="Precious Door logo: a truck in front of a construction crane">
+    </div>
+  </div>
+  <div class="road" aria-hidden="true"></div>
+</section>
+
+<section class="sec" id="about" aria-labelledby="t-about">
+  <div class="wrap">
+    <div class="head">
+      <p class="lbl" data-en="About us">من نحن</p>
+      <h2 id="t-about" data-en="A Saudi company built for reliable supply">شركة سعودية بُنيت للإمداد الموثوق</h2>
+    </div>
+    <div class="about">
+      <div class="about-text">
+        <p data-en="Precious Door is a Saudi company specialising in transport and contracting, headquartered in Madinah and established in 2026 as a limited liability company.">بريشيوس دور شركة سعودية متخصصة في النقل والمقاولات، مقرها المدينة المنورة، وقد تأسست عام 2026 في صورة شركة ذات مسؤولية محدودة.</p>
+        <p data-en="It is built on an ambitious vision rooted in operational excellence, reliability and sustainable growth, aiming to establish a leading business model in transport and logistics and to contribute actively to the construction and urban development sector.">وتنطلق الشركة من رؤية طموحة ترتكز على التميز التشغيلي، والموثوقية، والنمو المستدام، واضعةً نصب أعينها بناء نموذج أعمال رائد في قطاع النقل والخدمات اللوجستية، والمساهمة الفاعلة في دعم قطاع الإنشاءات والتطوير العمراني.</p>
+        <div class="serve">
+          <h3 data-en="Who we serve">من نخدم</h3>
+          <p data-en="We build long-term, trust-based commercial relationships with entities across the construction sector.">نبني علاقات تجارية طويلة الأمد قائمة على الثقة مع الجهات العاملة في قطاع الإنشاءات.</p>
+          <ul>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-factory"/></svg><span data-en="Ready-mix concrete plants">مصانع الخرسانة الجاهزة</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-hardhat"/></svg><span data-en="Contracting companies">شركات المقاولات</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg><span data-en="Construction-sector entities">جهات قطاع الإنشاءات</span></li>
+          </ul>
+        </div>
+      </div>
+      <dl class="kv">
+        <div><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg><dt data-en="Founded">سنة التأسيس</dt><dd>2026</dd></div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><dt data-en="Headquarters">المقر</dt><dd data-en="Madinah, KSA">المدينة المنورة</dd></div>
+        <div class="wide"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg><dt data-en="Legal form">الشكل النظامي</dt><dd data-en="Limited Liability Company">شركة ذات مسؤولية محدودة</dd></div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg><dt data-en="Sector">القطاع</dt><dd data-en="Transport &amp; Contracting">النقل والمقاولات</dd></div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-filecheck"/></svg><dt data-en="Licensed activities">الأنشطة المرخصة</dt><dd data-en="10 activities">10 أنشطة</dd></div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg><dt data-en="Company attribute">صفة الشركة</dt><dd data-en="Single owner">شخص واحد</dd></div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><dt data-en="CR status">حالة السجل</dt><dd data-en="Active">نشط</dd></div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-idcard"/></svg><dt data-en="Unified national no.">الرقم الوطني الموحد</dt><dd><span class="ltr">7054605519</span></dd></div>
+        <div><svg class="ic" aria-hidden="true"><use href="#i-calcheck"/></svg><dt data-en="CR issue date">تاريخ إصدار السجل</dt><dd><span class="ltr">20/06/2026</span></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec mist" id="services" aria-labelledby="t-services">
+  <div class="wrap">
+    <div class="head">
+      <p class="lbl" data-en="Activities &amp; services">أنشطتنا وخدماتنا</p>
+      <h2 id="t-services" data-en="Ten licensed activities in one supply chain">عشرة أنشطة مرخصة في سلسلة إمداد واحدة</h2>
+      <p class="intro" data-en="Every activity below is licensed under our commercial registration and shown with its official activity code.">كل نشاط أدناه مرخص وفق السجل التجاري، ومعه رمز النشاط الرسمي.</p>
+    </div>
+    <div class="manifest">
+      <article class="grp">
+        <header><span>01</span><h3 data-en="Transport &amp; freight">النقل والشحن</h3><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></header>
+        <ul>
+          <li><span class="code">492300</span><span data-en="Heavy freight transport">النقل الثقيل للبضائع</span></li>
+          <li><span class="code">492302</span><span data-en="Transport of goods and equipment (heavy haulage)">نقل البضائع والمعدات (النقل الثقيل)</span></li>
+          <li><span class="code">492311</span><span data-en="Light freight transport">النقل الخفيف للبضائع</span></li>
+        </ul>
+      </article>
+      <article class="grp">
+        <header><span>02</span><h3 data-en="Logistics &amp; operations">الخدمات اللوجستية والتشغيل</h3><svg class="ic" aria-hidden="true"><use href="#i-package"/></svg></header>
+        <ul>
+          <li><span class="code">522931</span><span data-en="Logistics services">الخدمات اللوجستية</span></li>
+          <li><span class="code">522114</span><span data-en="Operation of cargo loading and unloading centers">تشغيل مراكز تحميل وتفريغ البضائع</span></li>
+          <li><span class="code">522111</span><span data-en="Operation of truck parking">تشغيل مواقف الشاحنات</span></li>
+        </ul>
+      </article>
+      <article class="grp">
+        <header><span>03</span><h3 data-en="Spare parts">قطع الغيار</h3><svg class="ic" aria-hidden="true"><use href="#i-wrench"/></svg></header>
+        <ul>
+          <li><span class="code">453011</span><span data-en="Wholesale and retail of new vehicle spare parts and accessories (including car trim)">البيع بالجملة والتجزئة لقطع الغيار الجديدة للسيارات وتوابعها (وتشمل زينة السيارات)</span></li>
+          <li><span class="code">453012</span><span data-en="Wholesale and retail of used vehicle spare parts and accessories">البيع بالجملة والتجزئة لقطع الغيار المستعملة للسيارات وتوابعها</span></li>
+          <li><span class="code">453032</span><span data-en="Wholesale and retail of truck and heavy-transport spare parts">البيع بالجملة والتجزئة لقطع غيار الشاحنات والنقل الثقيل</span></li>
+        </ul>
+      </article>
+      <article class="grp">
+        <header><span>04</span><h3 data-en="Contracting">المقاولات</h3><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg></header>
+        <ul>
+          <li><span class="code">410010</span><span data-en="General construction of residential buildings">الإنشاءات العامة للمباني السكنية</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="process" aria-labelledby="t-process">
+  <div class="wrap">
+    <div class="head">
+      <p class="lbl" data-en="How it works">آلية العمل</p>
+      <h2 id="t-process" data-en="From your request to delivery in three steps">من طلبك إلى التنفيذ في ثلاث خطوات</h2>
+    </div>
+    <ol class="steps">
+      <li class="step"><div class="step-top"><span class="ic-box"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg></span><b>01</b></div><h3 data-en="Send your request">أرسل طلبك</h3><p data-en="Tell us what you need to transport or supply, the quantity and the location, by form, WhatsApp or phone.">أخبرنا بما تحتاج نقله أو توريده، والكمية والموقع، عبر النموذج أو واتساب أو الهاتف.</p></li>
+      <li class="step"><div class="step-top"><span class="ic-box"><svg class="ic" aria-hidden="true"><use href="#i-clipcheck"/></svg></span><b>02</b></div><h3 data-en="We confirm the details">نؤكد التفاصيل</h3><p data-en="Our team reviews the request and contacts you to confirm the scope, schedule and price.">يراجع فريقنا الطلب ويتواصل معك لتأكيد النطاق والموعد والسعر.</p></li>
+      <li class="step"><div class="step-top"><span class="ic-box"><svg class="ic" aria-hidden="true"><use href="#i-flag"/></svg></span><b>03</b></div><h3 data-en="We deliver and follow up">ننفذ ونتابع</h3><p data-en="We carry out the work with a professional team and stay in touch until it is completed.">ننفذ العمل بفريق محترف، ونبقى على تواصل معك حتى اكتماله.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec mist" id="vision" aria-labelledby="t-vision">
+  <div class="wrap">
+    <div class="head">
+      <p class="lbl" data-en="Mission &amp; vision">رؤيتنا ورسالتنا</p>
+      <h2 id="t-vision" data-en="Where we are going, and how we get there">إلى أين نتجه، وكيف نصل</h2>
+    </div>
+    <div class="vm">
+      <article>
+        <div class="vm-top"><p class="lbl" data-en="Our vision">رؤيتنا</p><span class="ic-box"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></span></div>
+        <h3 data-en="A trusted strategic partner">شريك استراتيجي موثوق</h3>
+        <p data-en="To be one of the leading brands in transport and logistics, and a trusted strategic partner in building-materials supply chains, through performance excellence, operational leadership and sustainable growth.">أن نكون إحدى العلامات الرائدة في قطاع النقل والخدمات اللوجستية، وأن نصبح شريكًا استراتيجيًا موثوقًا في سلاسل إمداد مواد البناء، من خلال التميز في الأداء، والريادة في التشغيل، والنمو المستدام.</p>
+      </article>
+      <article>
+        <div class="vm-top"><p class="lbl" data-en="Our mission">رسالتنا</p><span class="ic-box"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg></span></div>
+        <h3 data-en="Integrated, reliable solutions">حلول متكاملة وموثوقة</h3>
+        <p data-en="To deliver integrated, reliable solutions for transporting and supplying raw and building materials, through a qualified fleet, high operational efficiency and a professional team, meeting our customers' needs, supporting the continuity of their business and contributing to urban development.">تقديم حلول متكاملة وموثوقة في نقل وتوريد المواد الخام ومواد البناء، من خلال أسطول مؤهل، وكفاءة تشغيلية عالية، وفريق عمل محترف، بما يضمن تلبية احتياجات عملائنا، وتعزيز استمرارية أعمالهم، والمساهمة في دفع عجلة التنمية العمرانية.</p>
+      </article>
+    </div>
+
+    <h3 class="sub" data-en="Our core values">قيمنا المؤسسية</h3>
+    <div class="vals">
+      <div class="val"><div class="val-top"><span class="ic-box"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></span><b>01</b></div><h4 data-en="Reliability">الموثوقية</h4><p data-en="We keep our promises and build relationships on trust.">نلتزم بوعودنا ونبني علاقاتنا على الثقة.</p></div>
+      <div class="val"><div class="val-top"><span class="ic-box"><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg></span><b>02</b></div><h4 data-en="Professionalism">الاحترافية</h4><p data-en="We work to the highest professional standards.">نؤدي أعمالنا وفق أعلى المعايير المهنية.</p></div>
+      <div class="val"><div class="val-top"><span class="ic-box"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg></span><b>03</b></div><h4 data-en="Quality">الجودة</h4><p data-en="We make excellence the standard in every operation.">نجعل الإتقان معيارًا في جميع عملياتنا.</p></div>
+      <div class="val"><div class="val-top"><span class="ic-box"><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg></span><b>04</b></div><h4 data-en="Responsibility">المسؤولية</h4><p data-en="We are accountable to our customers, partners and society.">نتحمل مسؤولية أعمالنا تجاه عملائنا وشركائنا والمجتمع.</p></div>
+      <div class="val"><div class="val-top"><span class="ic-box"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg></span><b>05</b></div><h4 data-en="Development">التطوير</h4><p data-en="Continuous progress is the foundation of sustainability and success.">نؤمن بأن التقدم المستمر هو أساس الاستدامة والنجاح.</p></div>
+      <div class="val"><div class="val-top"><span class="ic-box"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span><b>06</b></div><h4 data-en="Partnership">الشراكة</h4><p data-en="Our customers' success is an extension of our own.">نؤمن بأن نجاح عملائنا هو امتداد لنجاحنا.</p></div>
+    </div>
+
+    <h3 class="sub" data-en="Our strategic objectives">أهدافنا الاستراتيجية</h3>
+    <ol class="obj">
+      <li><b>01</b><div><h4><svg class="ic" aria-hidden="true"><use href="#i-trophy"/></svg><span data-en="Sector leadership">الريادة في القطاع</span></h4><p data-en="Establish the company among the leading specialists in transporting and supplying building and raw materials, through a professional operating system and advanced standards.">ترسيخ مكانة الشركة ضمن أبرز الكيانات المتخصصة في نقل وتوريد مواد البناء والمواد الخام، وفق منظومة عمل احترافية ومعايير تشغيل متقدمة.</p></div></li>
+      <li><b>02</b><div><h4><svg class="ic" aria-hidden="true"><use href="#i-gauge"/></svg><span data-en="Operational excellence">التميز التشغيلي</span></h4><p data-en="Develop an integrated transport and supply management system built on efficiency, speed, accuracy and optimal use of resources.">تطوير منظومة متكاملة لإدارة النقل والإمداد، ترتكز على الكفاءة والسرعة والدقة والاستغلال الأمثل للموارد.</p></div></li>
+      <li><b>03</b><div><h4><svg class="ic" aria-hidden="true"><use href="#i-route"/></svg><span data-en="Supply reliability">موثوقية الإمداد</span></h4><p data-en="Keep materials flowing to customers and projects, and meet operational commitments with the highest levels of discipline and reliability.">ضمان استمرارية تدفق المواد إلى العملاء والمشاريع، والوفاء بالالتزامات التشغيلية وفق أعلى مستويات الانضباط والموثوقية.</p></div></li>
+      <li><b>04</b><div><h4><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><span data-en="Strategic partnership">الشراكة الاستراتيجية</span></h4><p data-en="Build long-term commercial relationships with ready-mix concrete plants, contractors and construction-sector entities.">بناء علاقات تجارية طويلة الأمد مع مصانع الخرسانة الجاهزة وشركات المقاولات والجهات العاملة في قطاع الإنشاءات.</p></div></li>
+      <li><b>05</b><div><h4><svg class="ic" aria-hidden="true"><use href="#i-expand"/></svg><span data-en="Investment expansion">التوسع الاستثماري</span></h4><p data-en="Grow operating assets, strengthen the transport fleet and open new horizons for geographic and commercial expansion.">تنمية الأصول التشغيلية وتعزيز أسطول النقل وفتح آفاق جديدة للتوسع الجغرافي والتجاري.</p></div></li>
+      <li><b>06</b><div><h4><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg><span data-en="Quality &amp; sustainability">الجودة والاستدامة</span></h4><p data-en="Embed a culture of quality, safety and environmental responsibility across all stages of work and operations.">ترسيخ ثقافة الجودة والسلامة والمسؤولية البيئية في مختلف مراحل العمل والتشغيل.</p></div></li>
+      <li><b>07</b><div><h4><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg><span data-en="Innovation &amp; development">الابتكار والتطوير</span></h4><p data-en="Use modern technology and smart solutions to improve performance, operational efficiency and competitiveness.">توظيف التقنيات الحديثة والحلول الذكية لتطوير الأداء، وتحسين كفاءة العمليات، وتعزيز القدرة التنافسية.</p></div></li>
+      <li><b>08</b><div><h4><svg class="ic" aria-hidden="true"><use href="#i-gem"/></svg><span data-en="Sustainable value creation">خلق قيمة مستدامة</span></h4><p data-en="Achieve balanced economic growth, maximise value for customers and partners, and make trust the foundation of every successful commercial relationship.">تحقيق نمو اقتصادي متوازن، وتعظيم القيمة المضافة للعملاء والشركاء، وترسيخ الثقة بوصفها أساسًا لكل علاقة تجارية ناجحة.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="clients" aria-labelledby="t-clients">
+  <div class="wrap">
+    <div class="head">
+      <p class="lbl" data-en="Our clients">عملاؤنا</p>
+      <h2 id="t-clients" data-en="Trusted by plants, contractors and builders">ثقة مصانع ومقاولين وشركات إنشاء</h2>
+      <p class="intro" data-en="We value the trust of our clients and partners across the construction and building-materials sector.">نعتز بثقة عملائنا وشركائنا في قطاع الإنشاءات ومواد البناء.</p>
+    </div>
+    <div class="logos">
+      <div class="logo"><img src="{{ROOT}}img/juhani.webp" width="297" height="320" loading="lazy" decoding="async" alt="شعار مساعد الجهني للخرسانة الجاهزة والبلوك" data-en-alt="Mosaed Al-Juhani Ready-Mix and Block logo"></div>
+      <div class="logo"><img src="{{ROOT}}img/alwesam.webp" width="320" height="188" loading="lazy" decoding="async" alt="شعار الوسام" data-en-alt="Alwesam logo"></div>
+      <div class="logo"><img src="{{ROOT}}img/b-logo.webp" width="233" height="320" loading="lazy" decoding="async" alt="شعار أحد عملائنا" data-en-alt="Client logo"></div>
+      <div class="logo dark"><img src="{{ROOT}}img/sacc.webp" width="320" height="78" loading="lazy" decoding="async" alt="شعار شركة سنا الأوائل للمقاولات SACC" data-en-alt="SACC Sana Al-Awael Contracting logo"></div>
+      <div class="logo"><img src="{{ROOT}}img/masar.webp" width="320" height="223" loading="lazy" decoding="async" alt="شعار شركة المسار الحديث المحدودة" data-en-alt="Al-Masar Al-Hadeeth Co. Ltd logo"></div>
+      <div class="logo"><img src="{{ROOT}}img/takamol.webp" width="320" height="291" loading="lazy" decoding="async" alt="شعار مصنع التكامل لمعدات البناء" data-en-alt="Al-Takamol Factory for Building Machines logo"></div>
+      <div class="logo"><img src="{{ROOT}}img/arabia.webp" width="242" height="320" loading="lazy" decoding="async" alt="شعار العربية" data-en-alt="Al Arabia logo"></div>
+      <div class="logo"><img src="{{ROOT}}img/kayan.webp" width="320" height="250" loading="lazy" decoding="async" alt="شعار كيان المدينة" data-en-alt="Kayan AlMadinah logo"></div>
+      <div class="logo"><img src="{{ROOT}}img/mr.webp" width="320" height="295" loading="lazy" decoding="async" alt="شعار MR" data-en-alt="MR logo"></div>
+    </div>
+    <div class="quote on-dark">
+      <div>
+        <p class="lbl" data-en="Partnership">قيمة الشراكة</p>
+        <p class="q" data-en="We believe our customers' success is an extension of our own.">نؤمن بأن نجاح عملائنا هو امتداد لنجاحنا.</p>
+      </div>
+      <a class="btn btn-amber" href="#contact" data-en="Become our next client">كن عميلنا القادم</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec mist" id="faq" aria-labelledby="t-faq">
+  <div class="wrap narrow">
+    <div class="head">
+      <p class="lbl" data-en="FAQ">الأسئلة الشائعة</p>
+      <h2 id="t-faq" data-en="Answers to common questions">إجابات عن أكثر الأسئلة تكرارًا</h2>
+    </div>
+    <div class="faqs">
+      <details class="faq"><summary data-en="What services does Precious Door provide?">ما هي خدمات بريشيوس دور؟</summary><p data-en="We provide heavy and light freight transport, logistics services including the operation of cargo loading and unloading centers and truck parking, wholesale and retail of spare parts, and contracting in the general construction of residential buildings.">نقدم النقل والشحن (الثقيل والخفيف)، والخدمات اللوجستية بما فيها تشغيل مراكز تحميل وتفريغ البضائع ومواقف الشاحنات، والبيع بالجملة والتجزئة لقطع الغيار، والمقاولات في الإنشاءات العامة للمباني السكنية.</p></details>
+      <details class="faq"><summary data-en="Where is the company located?">أين يقع مقر الشركة؟</summary><p data-en="Our headquarters is in Madinah, Abu Kabir District, Muhammad Ibn Abdul Muneam Ibn Ammar Street, Building 7452. The national short address is DMWF7452.">مقرنا في المدينة المنورة، حي أبو كبير، شارع محمد بن عبدالمنعم بن عمار، مبنى 7452. والعنوان الوطني المختصر DMWF7452.</p></details>
+      <details class="faq"><summary data-en="Who are your clients?">من هم عملاء الشركة؟</summary><p data-en="We work with ready-mix concrete plants, contracting companies and other construction-sector entities.">نتعامل مع مصانع الخرسانة الجاهزة وشركات المقاولات وجهات قطاع الإنشاءات.</p></details>
+      <details class="faq"><summary data-en="How do I request a service or a quote?">كيف أطلب خدمة أو عرض سعر؟</summary><p data-en="Use the contact form on this page, message us on WhatsApp, or call us. Our team reviews your request and contacts you to confirm the details.">استخدم نموذج التواصل في هذه الصفحة، أو راسلنا عبر واتساب، أو اتصل بنا. يراجع فريقنا طلبك ويتواصل معك لتأكيد التفاصيل.</p></details>
+      <details class="faq"><summary data-en="Can you transport equipment as well as goods?">هل تنقلون المعدات إضافة إلى البضائع؟</summary><p data-en="Yes. Transport of goods and equipment by heavy haulage is one of our licensed activities (code 492302).">نعم، نقل البضائع والمعدات بالنقل الثقيل أحد أنشطتنا المرخصة (الرمز 492302).</p></details>
+      <details class="faq"><summary data-en="Do you sell truck spare parts?">هل تبيعون قطع غيار الشاحنات؟</summary><p data-en="Yes. We sell truck and heavy-transport spare parts wholesale and retail, along with new and used vehicle spare parts and accessories.">نعم، نبيع قطع غيار الشاحنات والنقل الثقيل بالجملة والتجزئة، إضافة إلى قطع الغيار الجديدة والمستعملة للسيارات وتوابعها.</p></details>
+      <details class="faq"><summary data-en="Is the company officially licensed?">هل الشركة مرخصة رسميًا؟</summary><p data-en="Yes. Precious Door is a limited liability company with an active commercial registration, unified national number 7054605519, issued on 20/06/2026, covering ten licensed activities.">نعم، بريشيوس دور شركة ذات مسؤولية محدودة بسجل تجاري نشط، الرقم الوطني الموحد 7054605519، صدر بتاريخ 20/06/2026، ويشمل عشرة أنشطة مرخصة.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact" aria-labelledby="t-contact">
+  <div class="wrap">
+    <div class="head">
+      <p class="lbl" data-en="Contact &amp; address">التواصل والعنوان</p>
+      <h2 id="t-contact" data-en="Tell us what you need to move or supply">أخبرنا بما تحتاج نقله أو توريده</h2>
+      <p class="intro" data-en="Choose the way that suits you: call, message us on WhatsApp, email us, or send your request below.">اختر الطريقة الأنسب لك: اتصال، أو واتساب، أو بريد إلكتروني، أو أرسل طلبك من النموذج أدناه.</p>
+    </div>
+    <div class="contact">
+      <div class="cards">
+        <a class="cline" href="tel:{{PHONE}}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+          <span><small data-en="Phone">الهاتف</small><b class="big ltr">{{PHONE_DISPLAY}}</b></span>
+        </a>
+        <a class="cline" href="{{WA_URL}}" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.2-4.2A8.5 8.5 0 1 1 20.5 12z"/><path d="M9 8.5c.2 2.7 3.3 5.8 6 6l1.3-1.3-2-1-.9.7c-.9-.4-1.8-1.3-2.2-2.2l.7-.9-1-2z"/></svg>
+          <span><small data-en="WhatsApp">واتساب</small><b class="big ltr">{{PHONE_DISPLAY}}</b></span>
+        </a>
+        <a class="cline" href="mailto:{{EMAIL}}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <span><small data-en="Email">البريد الإلكتروني</small><b class="mail ltr">{{EMAIL}}</b></span>
+        </a>
+        <a class="cline" href="{{MAPS_URL}}" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span><small data-en="Address · open in Google Maps">العنوان · فتح في خرائط جوجل</small><b data-en="Madinah, Abu Kabir District, Muhammad Ibn Abdul Muneam Ibn Ammar St., Building 7452, Secondary No. 2765, Postal code 42396">المدينة المنورة، حي أبو كبير، شارع محمد بن عبدالمنعم بن عمار، مبنى 7452، الرقم الفرعي 2765، الرمز البريدي 42396</b></span>
+        </a>
+        <div class="cline static">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7l8-4 8 4v10l-8 4-8-4z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg>
+          <span><small data-en="National short address">العنوان الوطني المختصر</small><b class="plate">DMWF7452</b></span>
+        </div>
+        <a class="btn btn-line vcf" href="{{ROOT}}precious-door.vcf" download data-en="Save to contacts">حفظ في جهات الاتصال</a>
+      </div>
+
+      <form id="form" novalidate>
+        <h3 data-en="Send an inquiry">أرسل استفسارك</h3>
+        <div class="row2">
+          <div class="fld"><label for="fName" data-en="Your name">الاسم</label><input id="fName" name="name" autocomplete="name" required></div>
+          <div class="fld"><label for="fPhone" data-en="Phone (optional)">الجوال (اختياري)</label><input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr"></div>
+        </div>
+        <div class="fld"><label for="fService" data-en="Service">الخدمة المطلوبة</label>
+          <select id="fService" name="service">
+            <option value="transport" data-en="Transport &amp; freight">النقل والشحن</option>
+            <option value="logistics" data-en="Logistics &amp; operations">الخدمات اللوجستية والتشغيل</option>
+            <option value="spare" data-en="Spare parts">قطع الغيار</option>
+            <option value="contracting" data-en="Contracting">المقاولات</option>
+            <option value="other" data-en="Something else">أخرى</option>
+          </select>
+        </div>
+        <div class="fld"><label for="fMsg" data-en="Your request">تفاصيل الطلب</label><textarea id="fMsg" name="message" required placeholder="مثال: نحتاج نقل خرسانة جاهزة إلى موقع في المدينة المنورة." data-en-ph="Example: we need ready-mix concrete delivered to a site in Madinah."></textarea></div>
+        <p class="err" id="err" role="alert"></p>
+        <div class="actions">
+          <a class="btn btn-wa" id="wa" href="{{WA_URL}}" target="_blank" rel="noopener" data-en="Send via WhatsApp">إرسال عبر واتساب</a>
+          <a class="btn btn-line" id="mail" href="mailto:{{EMAIL}}" data-en="Send by email">إرسال بالبريد</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot on-dark">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="#top"><i aria-hidden="true"></i><span class="bn"><b data-en="Precious Door">بريشيوس دور</b><small data-en="Transport &amp; Contracting">النقل والمقاولات</small></span></a>
+      <p data-en="Your trusted partner in building-materials supply chains.">شريككم الموثوق في سلاسل إمداد مواد البناء.</p>
+    </div>
+    <nav class="foot-links" aria-label="روابط سريعة" data-en-aria="Quick links">
+      <h3 data-en="Quick links">روابط سريعة</h3>
+      <a href="#about" data-en="About">من نحن</a>
+      <a href="#services" data-en="Services">خدماتنا</a>
+      <a href="#clients" data-en="Clients">عملاؤنا</a>
+      <a href="#faq" data-en="FAQ">الأسئلة الشائعة</a>
+      <a href="#contact" data-en="Contact">تواصل معنا</a>
+    </nav>
+    <div class="foot-contact">
+      <h3 data-en="Contact">تواصل معنا</h3>
+      <a href="tel:{{PHONE}}"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span class="ltr">{{PHONE_DISPLAY}}</span></a>
+      <a href="mailto:{{EMAIL}}"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span class="ltr">{{EMAIL}}</span></a>
+      <p><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span data-en="Madinah, Abu Kabir District, KSA">المدينة المنورة، حي أبو كبير، المملكة العربية السعودية</span></p>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <span data-en="© 2026 Precious Door Company. All rights reserved.">© 2026 شركة بريشيوس دور. جميع الحقوق محفوظة.</span>
+    <span><span data-en="CR no.">السجل التجاري</span> <span class="ltr">7054605519</span></span>
+  </div>
+</footer>
+
+<!-- floating actions -->
+<div class="dock" id="dock">
+  <button class="totop" id="totop" type="button" aria-label="العودة للأعلى" data-en-aria="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg></button>
+  <a class="wa-fab" href="{{WA_URL}}" target="_blank" rel="noopener" aria-label="واتساب" data-en-aria="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.2-4.2A8.5 8.5 0 1 1 20.5 12z"/><path d="M9 8.5c.2 2.7 3.3 5.8 6 6l1.3-1.3-2-1-.9.7c-.9-.4-1.8-1.3-2.2-2.2l.7-.9-1-2z"/></svg></a>
+  <button class="fab" id="fab" type="button" aria-haspopup="dialog" aria-controls="chat">
+    <span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span>
+    <span data-en="Ask the assistant">اسأل المساعد</span>
+  </button>
+</div>
+<nav class="mbar" aria-label="إجراءات سريعة" data-en-aria="Quick actions">
+  <a href="tel:{{PHONE}}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span data-en="Call">اتصل</span></a>
+  <a href="{{WA_URL}}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.2-4.2A8.5 8.5 0 1 1 20.5 12z"/><path d="M9 8.5c.2 2.7 3.3 5.8 6 6l1.3-1.3-2-1-.9.7c-.9-.4-1.8-1.3-2.2-2.2l.7-.9-1-2z"/></svg><span data-en="WhatsApp">واتساب</span></a>
+  <button type="button" id="mbarChat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><span data-en="Assistant">المساعد</span></button>
+</nav>
+
+<div class="chat" id="chat" role="dialog" aria-modal="false" aria-label="مساعد بريشيوس دور" data-en-aria="Precious Door assistant">
+  <div class="chat-h">
+    <span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span>
+    <div><b data-en="Precious Door assistant">مساعد بريشيوس دور</b><small data-en="Services, clients and quote requests">الخدمات والعملاء وطلبات الأسعار</small></div>
+    <button type="button" id="chatClose" aria-label="إغلاق" data-en-aria="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <form class="chat-f" id="chatForm">
+    <input id="chatIn" autocomplete="off" placeholder="اكتب سؤالك…" data-en-ph="Type your question…" aria-label="سؤالك" data-en-aria="Your question">
+    <button type="submit" id="chatSend" aria-label="إرسال" data-en-aria="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg></button>
+  </form>
+</div>
+
+<script>window.PD={lang:"{{LANG}}",phone:"{{PHONE}}",phoneDisplay:"{{PHONE_DISPLAY}}",wa:"{{WA}}",email:"{{EMAIL}}",maps:"{{MAPS_URL}}",host:"{{HOST}}"};</script>
+<script src="{{ROOT}}js/main.js?v={{VER}}" defer></script>
+</body>
+</html>
